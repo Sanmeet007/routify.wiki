@@ -15,6 +15,51 @@ To work effectively with Routify and make the most of its features, you will nee
 3. **Module-based JavaScript Usage:**
    Routify is built as a JavaScript module, and it requires you to use the `type="module"` attribute in the script tag when importing the router. Familiarity with module-based JavaScript usage is essential to integrate Routify seamlessly into your web application.
 
+Sure! Let's add the installation details to the documentation:
+
+---
+
+## Installation
+
+To use Routify in your project, follow these steps:
+
+1. **Clone or Download Routify**
+
+   You can clone the Routify repository from GitHub using the following command:
+
+   ```bash
+   git clone https://github.com/Sanmeet007/routify.git
+   ```
+
+   Alternatively, you can download the Routify repository as a ZIP file and extract it to your desired location.
+
+2. **Copy Routify Folder to Your Project**
+
+   After cloning or unzipping Routify, locate the `routify` folder and copy it to your current project's public folder.
+
+   For example, if your project structure looks like this ( taking express js example):
+
+   ```txt
+   my-project/
+   ├── public/
+   │   └── index.html
+   └── src/
+       └── ...
+   ```
+
+   Copy the `routify` folder to the `public` folder like this:
+
+   ```txt
+   my-project/
+   ├── public/
+   │   ├── index.html
+   │   └── routify/   <!-- Paste the routify folder here -->
+   └── src/
+       └── ...
+   ```
+
+> Note : The routify files needs to be servered statically from the server.
+
 ## Importing `router` from Routify
 
 To start using Routify's router and its various methods and event listeners, you must first import the `router` object. This object provides access to all the functionalities of Routify's routing module.
